@@ -1,0 +1,2 @@
+rode pip install requests
+abra proj.py e rode
